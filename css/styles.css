@@ -1,0 +1,24 @@
+/* Reset básico y variables de configuración */
+:root {
+    --color-primary: #0f866c; /* Verde del botón */
+    --color-primary-hover: #0c6a54;
+    --color-text-dark: #0f2c41; /* Azul oscuro del texto principal */
+    --color-text-light: #52636c; /* Gris para textos secundarios */
+    --color-bg-light: #f9f6f0; /* Color crema del fondo superior */
+    --color-bg-footer: #182230; /* Azul muy oscuro del footer negro */
+    --color-bg-gray: #f2f0ec; /* Gris claro de la sección de logos */
+    --font-heading: 'Georgia', serif; /* Tipografía aproximada para los títulos */
+    --font-body: 'Arial', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text-dark);
+    line-height: 1.6;
+}
