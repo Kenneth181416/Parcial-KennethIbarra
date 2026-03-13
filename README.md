@@ -1,12 +1,24 @@
 # Parcial de Programación - Mockup ExpressVPN
 
-Este proyecto es la entrega del parcial práctico de maquetación web. Consiste en la réplica de una landing page basada en el diseño de ExpressVPN.
+Este repositorio contiene la maquetación estática de una landing page inspirada en el diseño de ExpressVPN. Desarrollado utilizando exclusivamente HTML5 y CSS3, sin dependencias externas ni JavaScript.
 
-## Estructura del Proyecto
-- `index.html`: Estructura semántica de la página.
-- `css/styles.css`: Hoja de estilos.
-- `assets/images/`: Carpeta con las imágenes necesarias.
+## Descripción de la Página
+La interfaz está compuesta por las siguientes secciones:
+- **Header:** Navegación superior con el logo y opciones de idioma.
+- **Hero:** Sección inicial destacada con el llamado a la acción principal.
+- **Características:** Beneficios del servicio presentados en tres bloques alternos.
+- **Prensa:** Galería estática de logotipos de empresas.
+- **Footer:** Pie de página con enlaces adicionales y redes sociales.
 
-## Instrucciones de Uso
-1. Clonar el repositorio.
-2. Abrir el archivo `index.html` en cualquier navegador web.
+## Tecnologías y Herramientas
+- HTML5 (Estructura Semántica).
+- CSS3 (Diseño responsivo, Grid y Flexbox).
+- Git y GitHub (Control de versiones).
+
+## Estructura de Directorios
+- `index.html`: Archivo base principal.
+- `css/styles.css`: Hoja de estilos de la aplicación.
+- `assets/images/`: Archivos multimedia del proyecto.
+
+## Ejecución del Proyecto
+Para visualizar el proyecto localmente, simplemente se abre el archivo `index.html` en el navegador web.
