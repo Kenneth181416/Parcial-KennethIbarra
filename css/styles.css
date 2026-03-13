@@ -1,13 +1,20 @@
 /* Reset básico y variables de configuración */
 :root {
-    --color-primary: #0f866c; /* Verde del botón */
+    --color-primary: #0f866c;
+    /* Verde del botón */
     --color-primary-hover: #0c6a54;
-    --color-text-dark: #0f2c41; /* Azul oscuro del texto principal */
-    --color-text-light: #52636c; /* Gris para textos secundarios */
-    --color-bg-light: #f9f6f0; /* Color crema del fondo superior */
-    --color-bg-footer: #182230; /* Azul muy oscuro del footer negro */
-    --color-bg-gray: #f2f0ec; /* Gris claro de la sección de logos */
-    --font-heading: 'Georgia', serif; /* Tipografía aproximada para los títulos */
+    --color-text-dark: #0f2c41;
+    /* Azul oscuro del texto principal */
+    --color-text-light: #52636c;
+    /* Gris para textos secundarios */
+    --color-bg-light: #f9f6f0;
+    /* Color crema del fondo superior */
+    --color-bg-footer: #182230;
+    /* Azul oscuro del footer negro */
+    --color-bg-gray: #f2f0ec;
+    /* Gris claro de la sección de logos */
+    --font-heading: 'Georgia', serif;
+    /* Tipografía para los títulos */
     --font-body: 'Arial', sans-serif;
 }
 
@@ -21,4 +28,263 @@ body {
     font-family: var(--font-body);
     color: var(--color-text-dark);
     line-height: 1.6;
+    background-color: #ffffff;
+}
+
+/* ================== UTILITIES ================== */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.btn-secondary {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ================== HEADER ================== */
+.header {
+    background-color: var(--color-bg-light);
+    padding: 15px 5%;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo img {
+    height: 25px;
+}
+
+.language-selector {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.flag-icon {
+    width: 20px;
+    height: auto;
+    border-radius: 50%;
+}
+
+/* ================== HERO SECTION ================== */
+.hero-section {
+    background-color: var(--color-bg-light);
+    display: flex;
+    flex-direction: column-reverse;
+    /* Móvil: Imagen arriba, texto abajo o viceversa */
+    padding: 40px 5%;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.hero-content h1 {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    color: var(--color-text-dark);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-image img {
+    max-width: 400px;
+    width: 100%;
+}
+
+/* ================== FEATURES SECTION ================== */
+.features-section {
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.features-section h2 {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    margin-bottom: 60px;
+}
+
+.features-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.feature-image img {
+    max-width: 300px;
+    width: 100%;
+}
+
+.feature-text {
+    text-align: left;
+    max-width: 400px;
+}
+
+.feature-text h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.feature-text p {
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+/* ================== PRESS LOGOS ================== */
+.press-section {
+    background-color: var(--color-bg-gray);
+    padding: 50px 5%;
+}
+
+.press-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.press-logos img {
+    height: 30px;
+    filter: grayscale(100%) opacity(0.7);
+    /* Para que parezcan logos grises */
+    transition: filter 0.3s;
+}
+
+.press-logos img:hover {
+    filter: grayscale(0%) opacity(1);
+}
+
+/* ================== FOOTER ================== */
+.footer {
+    background-color: var(--color-bg-footer);
+    color: white;
+    padding: 30px 5%;
+    font-size: 0.8rem;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ================== RESPONSIVE (ESCRITORIO) ================== */
+@media (min-width: 768px) {
+    .hero-section {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 60px 10% 100px;
+    }
+
+    .hero-content {
+        text-align: left;
+        flex: 1;
+        margin-top: 0;
+    }
+
+    .hero-image {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .feature-item {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        gap: 50px;
+    }
+
+    .feature-reverse {
+        flex-direction: row-reverse;
+    }
+
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+    }
 }
